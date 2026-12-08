@@ -1,0 +1,20 @@
+{
+  "name": "fastchat_hq",
+  "package": "fastchat-hq",
+  "version": "1.0.0",
+  "title": "مكتبة fastchat_hq — مكتبة fastchat_hq للغة APL للغة APL",
+  "description": "مكتبة fastchat_hq للغة APL. كلمات عربية للغة APL تلف حزمة fastchat_hq.",
+  "entry": "fastchat_hq_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastchat-hq"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastchat_hq"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastchat_hq"
+}
